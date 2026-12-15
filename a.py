@@ -1,1 +1,1 @@
-print("hi")
+print("hi 이소영 하이요")
